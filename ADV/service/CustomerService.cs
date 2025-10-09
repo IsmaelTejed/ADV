@@ -27,7 +27,7 @@ namespace ADV.service
                     {
                         var records = csv.GetRecords<Customer>().ToList();
 
-                        // Ejemplo de filtro: clientes cuyo país sea "USA"
+                       
                         var query = from customer in records
                                     where customer.Country == "Colombia"
                                     select customer;
